@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>惠州市华邦智能装备有限公司 - 工厂自动化方案及设备供应商
+</title>
+    <style>
+        /* 基础样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+        }
+body img {
+}
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #1a6fb3;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* 头部样式 */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1a6fb3;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #1a6fb3;
+        }
+        
+        /* 横幅区域 */
+        .banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1920x600') center/cover no-repeat;
+            padding: 120px 0;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .banner h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        
+        .banner p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #1a6fb3;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #135a94;
+        }
+        
+        /* 主要内容区域 */
+        .main-content {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 32px;
+            color: #222;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background-color: #1a6fb3;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            flex: 0 0 calc(33.333% - 30px);
+            margin-bottom: 40px;
+            text-align: center;
+            padding: 0 15px;
+        }
+        
+        .feature-icon {
+            font-size: 40px;
+            color: #1a6fb3;
+            margin-bottom: 20px;
+        }
+        
+        .feature-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        
+        /* 产品展示 */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        
+        .product-item {
+            flex: 0 0 calc(33.333% - 20px);
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .product-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-item:hover .product-img img {
+            transform: scale(1.1);
+        }
+        
+        .product-info {
+            padding: 20px;
+            background-color: #fff;
+        }
+        
+        .product-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        
+        /* 关于我们 */
+        .about-section {
+            display: flex;
+            align-items: center;
+            margin-top: 40px;
+        }
+        
+        .about-img {
+            flex: 0 0 50%;
+            padding-right: 30px;
+        }
+        
+        .about-img img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        
+        .about-content {
+            flex: 0 0 50%;
+            padding-left: 30px;
+        }
+        
+        /* 页脚 */
+        footer {
+            background-color: #222;
+            color: #fff;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        
+        .footer-column {
+            flex: 0 0 calc(25% - 30px);
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #fff;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background-color: #1a6fb3;
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #bbb;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: #fff;
+        }
+        
+        .contact-info li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info li i {
+            margin-right: 10px;
+            color: #1a6fb3;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid #444;
+            color: #bbb;
+            font-size: 14px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .feature-item, .product-item {
+                flex: 0 0 calc(50% - 20px);
+            }
+            
+            .footer-column {
+                flex: 0 0 calc(50% - 20px);
+            }
+            
+            .about-section {
+                flex-direction: column;
+            }
+            
+            .about-img, .about-content {
+                flex: 0 0 100%;
+                padding: 0;
+            }
+            
+            .about-img {
+                margin-bottom: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+            
+            .banner h1 {
+                font-size: 32px;
+            }
+            
+            .feature-item, .product-item {
+                flex: 0 0 100%;
+            }
+            
+            .footer-column {
+                flex: 0 0 100%;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <div class="container header-container">
+            <div class="logo"><img src="微信图片_20250719075909.jpg" width="57" height="232" alt=""/>
+              <div class="logo-text">惠州市华邦智能装备有限公司</div>
+          </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                    <li><a href="#products">产品中心</a></li>
+               <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 横幅区域 -->
+    <section class="banner" id="home">
+      <div class="container">
+        <h1>工厂自动化方案及设备供应商
+</h1>
+      </div>
+    <img src="微信图片_20250719093356.jpg" width="1507" height="1080" alt=""/>    </section>
+    <!-- 关于我们 -->
+    <section class="main-content">
+        <div class="container">
+            <div class="section-title" id="about">
+                <h2>关于华邦智能</h2>
+                <p>公司专业生产空调行业、冲压五金行业、电子装配、包装、物料搬运输送、电池生产线等</p>
+            </div>
+            
+          <div class="about-section">
+                <div class="about-img"></div>
+                <div class="about-content"></div>
+            </div>
+       <p>惠州华邦智能装备有限公司 始创于2018年，坐落于广东省惠州市惠城区小金口，地理位置优越，交   通便利。是一家集研发、设计、生产、销售和服务为一体的自动化生产设备的高新技术企业。现占地  面积2000多平米，拥有员工15人，其中工程技术工程师4人，售后服务工程师3人。公司自成立以来，  一直致力于解决企业 自动化改造，并拥有一批多年来长期致力于自动化设备的研发、设计及制造工作  的工程师及高级技术工程师。经过在自动化设备领域中的不断研发和探索，已成为非标自动化生产设  备的顶级供应商。
+公司专业生产空调行业、冲压五金行业、电子装配、包装、物料搬运输送、电池生产线等。
+我公司拥有专业的零件机床加工车间，装配车间，有效的保证设备的质量和生产周期，企业每年都  以快速健康增长的形式发展。
+目前公司可根据客户的要求，为客户量身定做稳定、高效、可靠的自动化生产设备，使产品达到高， 效率高质量的设备，不断发展而人力资源逐渐贫乏的今天，自动化生产代替人手操作已势在必行，我  们可为您设计并制造出国际领先的自动化设备。
+</p> </div>
+    </section>
+
+    <!-- 核心优势 -->
+    <section class="main-content" style="background-color: #f5f7fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>我们的优势</h2>
+                <p>华邦智能以技术创新为核心，为客户创造价值</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>专业技术</h3>
+                    <p>掌握智能装备核心技术</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>创新研发</h3>
+                    <p>持续推出创新产品</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>完善服务</h3>
+                    <p>提供售前咨询、售中支持、售后维护全方位服务</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品中心 -->
+    <section class="main-content">
+        <div class="container">
+            <div class="section-title" id="products">
+                <h2>产品中心</h2>
+                <p>我们提供全方位的智能装备产品，满足不同行业需求</p>
+            </div>
+            
+            <div class="products">
+                <div class="product-item">
+                    <div class="product-img"><img src="钢帘线.png" width="1312" height="616" alt=""/></div>
+                    <div class="product-info">
+                        <h3>钢帘线全自动包装机<br>
+                        </h3>
+                        <p>适用范围： 适用于钢帘线、电线、电缆等包装<br>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="稀土装窑.png" width="579" height="458" alt=""/></div>
+                    <div class="product-info">
+                        <h3>稀土装窑烘烤自动生产线</h3>
+                        <p>适用范围<br>
+                        适用于稀土、碳粉自动化烘烤生产线</p>
+                        <p>功能概述<br>
+                          从稀土倒入料仓后，全部实行自动化生产。包<br>
+                        括自动装钵、自动压料压孔、自动叠钵、自动进窑、 自</p>
+                        <p>动烘烤、自动出窑、自动拆钵、自动倒料、自动   清钵等。<br>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="钢轮包底纸机.png" width="862" height="647" alt=""/></div>
+                    <div class="product-info">
+                        <h3>钢轮包底纸机</h3>
+                        <p>多关节工业机器人，适用于焊接、搬运、装配等场景</p>
+                    </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="隧道炉.png" width="579" height="523" alt=""/></div>
+                    <div class="product-info">
+                        <h3>隧道炉
+                          <br>
+                        </h3>
+                        <p>适用范围： 适用于工业生产中的加热、干燥、固化、</p>
+                        <p>烧结、退火等工艺。 <br>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="粉末冶金全自动生产线.png" width="869" height="343" alt=""/></div>
+                    <div class="product-info">
+                        <h3>粉末冶金全自动生产线<br>
+                        </h3>
+                        <p>适用范围： 适用于粉末从成形、铺砂、高   温结晶、</p>
+                      <p>除砂、测密度、高频加热、校平、测厚、入库等全</p>
+                      <p>自动化的生产。<br>
+                      </p>
+                    </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="65230圆柱形动力电池自动组装线.png" width="786" height="633" alt=""/></div>
+                    <div class="product-info">
+                        <h3>65230圆柱形动力电池自动组装线<br>
+                        </h3>
+                        <p>适用范围<br>
+                        适用于65230动力电池自动组装</p>
+                        <p>功能概述<br>
+                          •       涵括从电芯整形、焊正负极 汇流盘、 端面贴胶纸、入壳、</p>
+                        <p>电芯焊接、装绝缘片、滚槽、封口、激光打标、注液前称重、</p>
+                        <p>注液、烘烤、注液后   称重、注液口焊接、正极盖焊接等   32道装</p>
+                        <p>配工序；</p>
+                        <p>•        装配过程无需人工干预；<br>
+                      </p>
+                    </div>
+                </div>
+            </div>
+             <div class="products">
+                <div class="product-item">
+                    <div class="product-img"><img src="untitled，.png" width="520" height="433"></div>
+                    <div class="product-info">
+                        <h3>45190动力电池生产线
+                          <br>
+                        </h3>
+                        <p>适用范围<br>
+                      用于45190圆注型动力电池全   自动组装</p>
+                        <p>功能概述<br>
+                          •     涵括从电芯整形、焊负极  汇流盘、端面贴胶纸、入  壳、电芯焊接、</p>
+                        <p>装正极盖、 激光密封焊接、密封性检  测、注液、注液口密封、激光</p>
+                        <p>打码接等28道装配工  序；<br>
+                        •     装配过程无需人工干预；</p>
+                        <p><br>
+                        </p>
+                  </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="untitled想.png" width="509" height="484"></div>
+                    <div class="product-info">
+                        <h3>软包铝塑膜成形机<br>
+                        </h3>
+                        <p>适用范围<br>
+                          用于软包电池自动化生产<br>
+                          功能概述<br>
+                        可根据不同软包电池生产。 快速成形、切断自动化生   产。</p>
+                        <p>效率：60 PPM</p>
+                  </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="untitled的.png" width="420" height="482"></div>
+                    <div class="product-info">
+                        <h3>真空注液机<br>
+                        </h3>
+                        <p>适用范围<br>
+                          用于18～46电池自动注液<br>
+                          功能概述<br>
+                          1、亚德客气动元件。<br>
+                          2、三菱PLC、威龙触摸屏控制。<br>
+                          3、步进马达驱动，步进加电解液。进口  真空泵<br>
+                          4、易接触电解液的部件采用304不锈钢  加工。<br>
+                          5、进口导轨、丝杆。<br>
+                          6、配有双手握安全保护装置。<br>
+                          8 、一次性将电解液加入电池中,尤其适   应高容量电池生产。<br>
+                          9、效率：48PPM<br>
+                        </p>
+                  </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="untitlsded.png" width="502" height="457"></div>
+                    <div class="product-info">
+                        <h3>气密检测机
+                          <br>
+                        </h3>
+                        <p>适用范围<br>
+                          用于电池、铜管、冷凝器等气密性 检测。<br>
+                          功能概述<br>
+                          1、亚德客气动元件,进口高压调压  阀、电磁阀<br>
+                          2 、三菱PLC 、威纶通屏<br>
+                          3、震煲自动下料、自动试气、自<br>
+                          动分料（分高压、低压、正常三组）<br>
+                        4、效率：60PPM.</p>
+                        <p>5、双通道检测，可做成单通道 。</p>
+                        <p><br>
+                        </p>
+                  </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="untitledd.png" width="388" height="517"></div>
+                    <div class="product-info">
+                        <h3>衍架式上下料机械手
+                          <br>
+                        </h3>
+                        <p>适用范围<br>
+                          用于各种上下料自动化生产<br>
+                          功能概述<br>
+                      可根据不同要求，抓取重量10～1000公斤，定位精准</p>
+                        <p>，采用集  成加工技术，适用于生产线的上下  料、工件</p>
+                        <p>翻转、工件转序等。使用  人工会造成劳动强度的增</p>
+                        <p>加, 容易   产生工伤事故, 效率也比较低下, 且  使用人工</p>
+                        <p>上下料的产品质量的稳定  性不够, 不能满足大批量生</p>
+                        <p>产的需   求。<br>
+                          <br>
+                        </p>
+                  </div>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-img"><img src="untitled.png" width="528" height="482"></div>
+                    <div class="product-info">
+                        <p>65230圆柱形电池套膜机<br>
+                        </p>
+                        <p>适用范围<br>
+                          适用于65230电池自动组装<br>
+                        </p>
+                        <p>功能概述<br>
+                          电池正负极贴面垫；感应送膜或定长送膜；套膜旋切；<br>
+                          •       多区温控；</p>
+                        <p>•      效率 15 PPM。<br>
+                        </p>
+                       
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于华邦</h3>
+                    <p style="color: #bbb;">惠州华邦智能装备有限公司 始创于2018年，坐落于广东省惠州市惠城区小金口，地理位置优越，交   通便利。是一家集研发、设计、生产、销售和服务为一体的自动化生产设备的高新技术企业。现占地  面积2000多平米，拥有员工15人，其中工程技术工程师4人，售后服务工程师3人。公司自成立以来，  一直致力于解决企业 自动化改造，并拥有一批多年来长期致力于自动化设备的研发、设计及制造工作  的工程师及高级技术工程师。经过在自动化设备领域中的不断研发和探索，已成为非标自动化生产设  备的顶级供应商。<br>
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#about">关于我们</a></li>
+                        <li><a href="#products">产品中心</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>产品</h3>
+                    <ul>
+                        <li><a href="#">自动化生产线</a></li>
+                        <li><a href="#">智能检测设备</a></li>
+                        <li><a href="#">工业机器人</a></li>
+                        <li><a href="#">智能仓储系统</a></li>
+                        <li><a href="#">MES系统</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column" id="contact">
+                    <h3>联系我们</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地址：广东省惠州市惠城区 惠州市惠城区小金口街道虎岭北路28号华邦智能装备有限公司</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>电话：18948287549</span></li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>工作时间：周一至周六 8:00-18：00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+          
+          </div>
+        </div>
+    </footer>
+</body>
+</html>
